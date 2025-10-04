@@ -9,17 +9,20 @@
     <h1>JS class</h1>
     <script>
         class student{
-            constructor(name,year){
+            constructor(name,year,date,){
                 this.name=name
                 this.year=year
+                this.date=date
             }
             age(){
-                let date=new Date()
-                return date.getFullYear()-this.year
+                let date = new Date()
+                return date.getFullYear() - this.year
+                let  = new Date()
+                return date.getFulldate() - this.date
             }
         }
-        student1=new student("Aarna",2013)
-        document.write("my name is ",student1.name," and my age is ",student1.age())
+        student1=new student("Aarna",2013,December)
+        document.write("my name is ",student1.name," and my age is ",student1.age," my birthday is ",student1.date())
     </script>
 </body>
 </html>
